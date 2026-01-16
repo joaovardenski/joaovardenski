@@ -11,7 +11,7 @@
   
   [![Linkedin](https://img.shields.io/badge/Linkedin-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jo%C3%A3o-vardenski/)
   [![Discord](https://img.shields.io/static/v1?message=Discord&logo=discord&label=&color=7289DA&logoColor=white&labelColor=&style=for-the-badge)](https://discord.com/users/Ranidoido#8353)
-  [![Instagram](https://img.shields.io/badge/instagram-0077B5?style=for-the-badge&logo=instagram&logoColor=white)](https://www.linkedin.com/in/jo%C3%A3o-vardenski/)
+  [![Instagram](https://img.shields.io/badge/instagram-0077B5?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/joaovardenski/)
   [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:joaovvandrade@gmail.com)
   [![Portfolio](https://img.shields.io/badge/Portfolio-000?style=for-the-badge&logo=ko-fi&logoColor=white)](https://portfolio-jv-two.vercel.app/)
 </div>
