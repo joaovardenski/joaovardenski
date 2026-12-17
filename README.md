@@ -2,11 +2,11 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=auto&height=200&section=header&text=João%20Victor%20Vardenski&fontSize=50" width="100%" />
           
   <h3 align="center">
-    Desenvolvedor Web • React • TypeScript • Node.js
+    Desenvolvedor Full Stack • React • TypeScript • Laravel • Node.js • SQL • n8n
   </h3>
 
   <p align="center">
-    Construção de aplicações web completas, do front-end ao back-end
+    Desenvolvimento de sistemas, integração de dados e automação de processos.
   </p>
   
   [![Linkedin](https://img.shields.io/badge/Linkedin-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jo%C3%A3o-vardenski/)
@@ -16,54 +16,79 @@
   [![Portfolio](https://img.shields.io/badge/Portfolio-000?style=for-the-badge&logo=ko-fi&logoColor=white)](https://portfolio-jv-two.vercel.app/)
 </div>
 
-## 👋 Sobre mim
+## 👨‍💻 Sobre mim
 
-Desenvolvedor Web com foco em **aplicações web modernas**, atuando no desenvolvimento de soluções completas, do front-end ao back-end.
-Possuo experiência prática na construção de sistemas web com **React, TypeScript e Node.js**, incluindo integração com APIs, banco de dados e painéis administrativos.
-Atualmente curso **Engenharia de Software na UEPG** e busco oportunidades de **estágio ou desenvolvedor júnior**, onde eu possa contribuir com soluções reais, aprender com o time e evoluir tecnicamente.
+Desenvolvedor Full Stack com experiência na construção de aplicações web, sistemas corporativos e soluções de automação.      
+Atualmente atuo no **Grupo Baston Aerossol**, desenvolvendo ferramentas internas que transformam dados em informações para tomada de decisão. Trabalho com aplicações web, dashboards gerenciais, integração de dados entre bancos SQL Server e automações com n8n.      
+Minha trajetória começou como freelancer, desenvolvendo sistemas completos desde o levantamento de requisitos até a implantação, trabalhando com diferentes tecnologias, integrações e regras de negócio.    
 
+🎓 Bacharel em Engenharia de Software pela Universidade Estadual de Ponta Grossa (UEPG).     
+🏆 Reconhecimentos em hackathons: 1º lugar Unimed, 2º lugar Itaipu e 5º lugar Copel.     
+🌎 Inglês avançado (Full Professional Proficiency).      
 
 ---
 
 ## 🚀 Tecnologias & Ferramentas
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=react,ts,js,nodejs,laravel,tailwind,mysql,postgres,git,github,figma,postman" height="50" />
+  <img src="https://skillicons.dev/icons?i=react,ts,js,nodejs,laravel,tailwind,mysql,postgres,docker,git,github,postman" height="50" />
 </div>
 
 ---
 
-## 🧩 Projetos em Destaque
+## 💼 Experiência & Projetos em Destaque
 
-### 🔹 [Euro Society — Agendamento de Quadras](https://euro-society-front.vercel.app/)
+### 🏢 Grupo Baston Aerossol — Desenvolvimento de Sistemas
 
-> **O Desafio:** Gerenciar horários de quadras esportivas de forma manual gera erros e ociosidade.  
-> **A Solução:** Um sistema Full Stack que permite ao usuário final agendar em segundos e ao admin gerenciar o negócio com métricas claras.
+Atuação no desenvolvimento de soluções internas para diferentes áreas da indústria, com foco em transformar dados operacionais em informações para tomada de decisão.
 
-**🛠️ Tecnologias:** ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react) ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white) ![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwind-css&logoColor=white) ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+**Principais atividades:**
 
-**Principais Features:**
-- ✅ **Agendamento Inteligente:** Prevenção de conflitos de horários.
-- 🔐 **Painel Admin:** Controle total sobre reservas e disponibilidade.
-- 📱 **Interface Responsiva:** Experiência otimizada para mobile e desktop.
+- Desenvolvimento de aplicações web e dashboards gerenciais.
+- Integração de dados entre múltiplos bancos e servidores SQL Server.
+- Desenvolvimento e evolução de automações com n8n.
+- Manutenção e aprimoramento de sistemas corporativos.
+- Identificação de oportunidades de otimização e redução de custos.
 
-🔗 **[Visualizar Projeto](https://euro-society-front.vercel.app/)**
+**Tecnologias:** Node.js, JavaScript, Laravel, SQL Server e n8n.
 
 ---
 
-### 🔹 [Lume — Gerenciador de Tarefas](https://lume-front.vercel.app/)
+### 📋 Vibração Jovem 2026 — Plataforma de Inscrições
 
-> **O Desafio:** Organizar tarefas diárias de forma simples sem distrações visuais excessivas.  
-> **A Solução:** Uma aplicação minimalista com foco em UX, permitindo gestão rápida de tarefas com persistência de dados segura.
+Desenvolvimento de uma plataforma completa de inscrições para um evento da Diocese de União da Vitória, com aproximadamente **400 participantes**.
 
-**🛠️ Tecnologias:** ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react) ![NodeJS](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white) ![Postgres](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+**Principais funcionalidades:**
 
-**Principais Features:**
-- 📝 **Gestão Completa:** CRUD eficiente de tarefas e categorias.
-- ⚡ **Performance:** Back-end robusto em Node.js com integração de banco relacional.
-- 🎨 **Foco em UI/UX:** Design limpo e intuitivo para produtividade.
+- Sistema completo de inscrições e gerenciamento de participantes.
+- Integração com Mercado Pago para pagamentos via Pix.
+- Confirmação automática de pagamentos por webhooks.
+- Expiração de cobranças não pagas.
+- Controle de vagas com prevenção de inscrições duplicadas e overbooking.
+- Painel administrativo para acompanhamento de inscrições e pagamentos.
 
-🔗 **[Visualizar Projeto](https://lume-front.vercel.app/)**
+**Tecnologias:** React, TypeScript, TailwindCSS, Laravel, PostgreSQL e Mercado Pago.
+
+🔗 **[Visualizar projeto](https://vibracao-web.vercel.app/)**
+
+---
+
+### ⚽ Euro Sports & Bar — Sistema de Agendamento
+
+Desenvolvimento de um sistema Full Stack para gerenciamento e agendamento de quadras esportivas, substituindo um processo que anteriormente era realizado manualmente pelo WhatsApp.
+
+**Resultados e funcionalidades:**
+
+- Eliminação dos conflitos de horários nas reservas.
+- Redução de aproximadamente **90% no atendimento manual**.
+- Agendamento online com controle de disponibilidade.
+- Autenticação com Google OAuth.
+- Controle de acesso para administradores e clientes.
+- Integração com Mercado Pago para cobrança antecipada de reservas.
+
+**Tecnologias:** React, TypeScript, TailwindCSS, Laravel, MySQL e Mercado Pago.
+
+🔗 **[Visualizar projeto](https://euro-society-front.vercel.app/)**
 
 ---
 
@@ -77,21 +102,34 @@ Atualmente curso **Engenharia de Software na UEPG** e busco oportunidades de **e
 
 ---
 
-## 🌱 Atualmente aprendendo
-- Arquitetura e organização de aplicações front-end escaláveis
-- Padrões e boas práticas com React e TypeScript aplicados em projetos reais
-- Desenvolvimento de APIs REST com Node.js e Express
-- Fluxos de versionamento, colaboração e controle de código com Git/GitHub
+## 🌱 Interesses técnicos
+
+- Arquitetura e desenvolvimento de sistemas Full Stack.
+- Engenharia de dados e integração entre bancos de dados.
+- Business Intelligence e visualização de informações.
+- Automação de processos e orquestração com n8n.
+- Inteligência Artificial aplicada a processos empresariais.
+- Infraestrutura, Docker e administração de servidores Linux.
+- Qualidade de software e testes automatizados.
 
 ---
 
-# 📊 Estatísticas do Github:
-![](https://nirzak-streak-stats.vercel.app/?user=joaovardenski&theme=dark&hide_border=false)<br/>
+## 📊 GitHub Stats
+
+<div align="center">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=joaovardenski&show_icons=true&theme=dark&hide_border=true&include_all_commits=true" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=joaovardenski&layout=compact&theme=dark&hide_border=true" />
+  <br/>
+  <img src="https://nirzak-streak-stats.vercel.app/?user=joaovardenski&theme=dark&hide_border=true" />
+</div>
 
 ---
-
-## 📫 Contato
-
-Estou aberto a novas oportunidades e desafios técnicos!
-- 💼 **LinkedIn:** [Conectar com João](https://www.linkedin.com/in/jo%C3%A3o-vardenski/)
-- 📧 **E-mail:** joaovvandrade@gmail.com
+<div align="center">
+  <h3>📫 Vamos conversar?</h3>
+  <p>
+    Aberto a conexões, projetos e oportunidades de colaboração.
+  </p>
+  <a href="mailto:joaovvandrade@gmail.com">joaovvandrade@gmail.com</a>
+  <br/><br/>
+  <i>"Transformando ideias e necessidades reais em soluções de software."</i>
+</div>
